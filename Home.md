@@ -18,6 +18,42 @@ No assumptions are made regarding the drawing behavior, it always draws behind t
 <li Class="GiddyUp.FactionRestrictions" />
 ```
 
+# Custom mounts
+
+```xml
+<li Class="GiddyUp.CustomMounts" />
+```
+
+# Allowed life stages
+
+```xml
+<li Class="GiddyUp.AllowedLifeStages" />
+```
+
+# Custom stats
+
+```xml
+<li Class="GiddyUp.CustomStats" />
+```
+
+# Drawing offset
+
+```xml
+<li Class="GiddyUp.DrawingOffset" />
+```
+
+# Research restrictions
+
+```xml
+<li Class="GiddyUp.ResearchRestrictions" />
+```
+
+# Special: Allowed jobs
+
+```xml
+<li Class="GiddyUp.AllowedJobDefs" />
+```
+
 # MayRequire example
 ...
 
