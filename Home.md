@@ -1,0 +1,26 @@
+This wiki explains how other modders can use the mod extensions of Giddy-Up. You can either add these mod extensions through a [PatchOperationAddModExtension](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAddModExtension), or if you are the author the original Def, you could just write it directly into the def itself using a [_MayRequire_](#MayRequire-example).
+
+# Basic overrides
+```xml
+<li Class="GiddyUp.Mountable" />
+<li Class="GiddyUp.NotMountable" />
+<li Class="GiddyUp.DrawInFront" />
+```
+
+The in-game mod options allow players to specify which animals are mountable or not, as well as swapping the draw behavior. By including these override extensions, the default assumptions are inverted. So, for example, if it would have by default allowed a monstrous animal to be mounted, the _NotMountable_ extension will prevent this default.
+
+Animals larger than bodySize 1.2 are assumed mountable.
+No assumptions are made regarding the drawing behavior, it always draws behind the pawn by default.
+
+# Faction restrictions
+
+```xml
+<li Class="GiddyUp.FactionRestrictions" />
+```
+
+# MayRequire example
+...
+
+```xml
+...
+```
