@@ -16,7 +16,7 @@ No assumptions are made regarding the drawing behavior, it always draws behind t
 # Faction restrictions
 
 ```xml
-<!-- extension of ThingDef -->
+<!-- extension of FactionDef -->
 <li Class="GiddyUp.FactionRestrictions">
 	<allowedWildAnimals>
 		<li>Thrumbo</li>
@@ -28,11 +28,14 @@ No assumptions are made regarding the drawing behavior, it always draws behind t
 	</allowedNonWildAnimals>
 	<mountChance>50</mountChance>
 	<wildAnimalWeight>25</wildAnimalWeight>
-	<nonWildAnimalWeight>5</nonWildAnimalWeight>
+	<nonWildAnimalWeight>75</nonWildAnimalWeight>
 </li>
 ```
 
-This allows you to restrict the mounting of a specific species
+This allows you to theme a faction so that they only pick from specific species during the mount generation phase.
+* **allowedWildAnimals** and **allowedNonWildAnimals:** these lists can be used however you'd like, their names are only a suggestive. They are tied to the weight fields, below.
+* **wildAnimalWeight** and **nonWildAnimalWeight:** The higher the number relative to the other, the more likely its corresponding list will be the pool used to pick from.
+* **mountChance:** The percentage odds any pawn of this faction will spawn mounted up during both friendly and hostile incidents.
 
 # Custom mounts
 
