@@ -38,8 +38,22 @@ This allows you to restrict the mounting of a specific species
 
 ```xml
 <!-- extension of PawnKindDef -->
-<li Class="GiddyUp.CustomMounts" />
+<li Class="GiddyUp.CustomMounts">
+	<mountChance>50</mountChance>
+	<possibleMounts>
+		<li>
+			<key>Horse</key>
+			<value>90</value>
+		</li>
+		<li>
+			<key>Thrumbo</key>
+			<value>10</value>
+		</li>
+	</possibleMounts>
+</li>
 ```
+
+This applies to specific pawnkinds, allowing you to override what type of mount they should spawn with. You could, for example, generate cavalry. units this way.
 
 # Allowed life stages
 
