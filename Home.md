@@ -99,7 +99,7 @@ Used to provided bonuses to animals.
 
 Giddy-Up will automatically attempt to sort out where the rider sits by analyzing the pixels of the sprite and trying to find where the transparency lies. In the event it doesn't get it right, you can specify the offsets manually here.
 
-These are Vector3 fields - X, Y, Z. normally you just need to change Z to have the pawn sit a bit higher/lower on the mount, and X is left/right. The Y offset can normally be ignored unless you're doing something fancy with layering.
+These are Vector3 fields - X, Y, Z. Normally you just need to change Z to have the pawn sit a bit higher/lower on the mount, and X is left/right. The Y offset can normally be ignored unless you're doing something fancy with layering.
 
 # Research restrictions
 
