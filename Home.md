@@ -2,6 +2,7 @@ This wiki explains how other modders can use the mod extensions of Giddy-Up. You
 
 # Basic overrides
 ```xml
+<!-- extension of ThingDef -->
 <li Class="GiddyUp.Mountable" />
 <li Class="GiddyUp.NotMountable" />
 <li Class="GiddyUp.DrawInFront" />
@@ -15,36 +16,56 @@ No assumptions are made regarding the drawing behavior, it always draws behind t
 # Faction restrictions
 
 ```xml
-<li Class="GiddyUp.FactionRestrictions" />
+<!-- extension of ThingDef -->
+<li Class="GiddyUp.FactionRestrictions">
+	<allowedWildAnimals>
+		<li>Thrumbo</li>
+		<li>Rhino</li>
+	</allowedWildAnimals>
+	<allowedNonWildAnimals>
+		<li>Horse</li>
+		<li>Ostrich</li>
+	</allowedNonWildAnimals>
+	<mountChance>50</mountChance>
+	<wildAnimalWeight>25</wildAnimalWeight>
+	<nonWildAnimalWeight>5</nonWildAnimalWeight>
+</li>
 ```
+
+This allows you to restrict the mounting of a specific species
 
 # Custom mounts
 
 ```xml
+<!-- extension of PawnKindDef -->
 <li Class="GiddyUp.CustomMounts" />
 ```
 
 # Allowed life stages
 
 ```xml
+<!-- extension of ThingDef -->
 <li Class="GiddyUp.AllowedLifeStages" />
 ```
 
 # Custom stats
 
 ```xml
+<!-- extension of PawnKindDef -->
 <li Class="GiddyUp.CustomStats" />
 ```
 
 # Drawing offset
 
 ```xml
+<!-- extension of ThingDef -->
 <li Class="GiddyUp.DrawingOffset" />
 ```
 
 # Research restrictions
 
 ```xml
+<!-- extension of ThingDef -->
 <li Class="GiddyUp.ResearchRestrictions" />
 ```
 
