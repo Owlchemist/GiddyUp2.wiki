@@ -53,14 +53,18 @@ This allows you to restrict the mounting of a specific species
 </li>
 ```
 
-This applies to specific pawnkinds, allowing you to override what type of mount they should spawn with. You could, for example, generate cavalry. units this way.
+This applies to specific pawnkinds, allowing you to override what type of mount they should spawn with. You could, for example, generate cavalry units this way.
 
 # Allowed life stages
 
 ```xml
 <!-- extension of ThingDef -->
-<li Class="GiddyUp.AllowedLifeStages" />
+<li Class="GiddyUp.AllowedLifeStages">
+	<allowedLifeStagesCSV>3,4</allowedLifeStagesCSV>
+</li>
 ```
+
+By default, only the final life stage is considered mountable (for most animals this would be their adult life stage). You can created a comma separated list of allowed life stages using this extension.
 
 # Custom stats
 
