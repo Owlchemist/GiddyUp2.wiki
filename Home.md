@@ -122,8 +122,47 @@ When the rider takes on a new job (a JobDef), they'll check if this is a job tha
 You can patch your JobDef into the whitelist using the example above.
 
 # MayRequire example
-...
 
 ```xml
-...
+<PawnKindDef ParentName="VFEM_Medieval_Knight">
+	<defName>VFEM_Medieval_King</defName>
+	<label>king</label>
+	<labelFemale>queen</labelFemale>
+	<combatPower>150</combatPower>
+	<minGenerationAge>30</minGenerationAge>
+	<maxGenerationAge>999</maxGenerationAge>
+	<itemQuality>Good</itemQuality>
+	<factionLeader>true</factionLeader>
+	<apparelRequired>
+		<li>VFEM_Apparel_KingsCrown</li>
+		<li>VFEM_Apparel_KingsRobes</li>
+	</apparelRequired>
+	<apparelMoney>
+		<min>1600</min>
+		<max>3000</max>
+	</apparelMoney>
+	<weaponMoney>
+		<min>500</min>
+		<max>700</max>
+	</weaponMoney>
+	<initialWillRange>3~5</initialWillRange>
+	<initialResistanceRange>20~30</initialResistanceRange>
+	<modExtensions>
+		<li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>50</mountChance>
+			<possibleMounts>
+				<li>
+					<key>Horse</key>
+					<value>90</value>
+				</li>
+				<li>
+					<key>Thrumbo</key>
+					<value>10</value>
+				</li>
+			</possibleMounts>
+		</li>
+	</modExtensions>
+</PawnKindDef>
 ```
+
+The last node shows an example of how to in-line the extension without needing to write up a patch file.
