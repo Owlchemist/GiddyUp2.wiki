@@ -109,8 +109,17 @@ This restricts the mounting of specific species unless a research project has co
 # Special: Allowed jobs
 
 ```xml
-<li Class="GiddyUp.AllowedJobDefs" />
+<Operation Class="PatchOperationAdd">
+	<xpath>Defs/JobDef[defName="Mounted"]/modExtensions/li[@Class="GiddyUp.AllowedJobDefs"]/allowedJobDefs</xpath>
+	<value>
+		<li>MyJobDef</li>
+	</value>
+</Operation>
 ```
+
+When the rider takes on a new job (a JobDef), they'll check if this is a job that can be accomplished while mounted. If they cannot, then they'll either dismount right away or look to park their ride near their job site. Note that the game uses the term "job" informally and it applies to most any actions, even attacking or using special abilities.
+
+You can patch your JobDef into the whitelist using the example above.
 
 # MayRequire example
 ...
