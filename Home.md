@@ -70,22 +70,41 @@ By default, only the final life stage is considered mountable (for most animals 
 
 ```xml
 <!-- extension of PawnKindDef -->
-<li Class="GiddyUp.CustomStats" />
+<li Class="GiddyUp.CustomStats">
+	<speedModifier>1.0</speedModifier>
+	<armorModifier>1.0</armorModifier>
+	<useMetalArmor>true</useMetalArmor>
+</li>
 ```
+
+Used to provided bonuses to animals.
 
 # Drawing offset
 
 ```xml
 <!-- extension of ThingDef -->
-<li Class="GiddyUp.DrawingOffset" />
+<li Class="GiddyUp.DrawingOffset">
+	<northOffset>(0.0, 0.0, 0.0)</northOffset>
+	<southOffset>(0.0, 0.0, 0.0)</southOffset>
+	<eastOffset>(0.0, 0.0, 0.0)</eastOffset>
+	<westOffset>(0.0, 0.0, 0.0)</westOffset>
+</li>
 ```
+
+Giddy-Up will automatically attempt to sort out where the rider sits by analyzing the pixels of the sprite and trying to find where the transparency lies. In the event it doesn't get it right, you can specify the offsets manually here.
 
 # Research restrictions
 
 ```xml
 <!-- extension of ThingDef -->
-<li Class="GiddyUp.ResearchRestrictions" />
+<li Class="GiddyUp.ResearchRestrictions">
+	<researchProjectDefs>
+		<li>DragonRiding</li>
+	</researchProjectDefs>
+	<researchProjectDefToAttack>MountedCombat</researchProjectDefToAttack>
+</li>
 ```
+This restricts the mounting of specific species unless a research project has completed, or even multiple projects.
 
 # Special: Allowed jobs
 
