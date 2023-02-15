@@ -58,6 +58,9 @@ This allows you to theme a faction so that they only pick from specific species 
 
 This applies to specific pawnkinds, allowing you to override what type of mount they should spawn with. You could, for example, generate cavalry units this way.
 
+* **mountChance:** The percentage odds that this pawnkind will spawn mounted up during both friendly and hostile incidents.
+* **possibleMounts:** This is a dictionary-type list of mounts the pawn may select from in the event they pass the mountChance roll. The value is an arbitrary weight and needn't add up to 100, as it is a normalized draw.
+
 # Allowed life stages
 
 ```xml
