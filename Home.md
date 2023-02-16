@@ -6,6 +6,9 @@ This wiki explains how other modders can use the mod extensions of Giddy-Up. You
 <li Class="GiddyUp.Mountable" />
 <li Class="GiddyUp.NotMountable" />
 <li Class="GiddyUp.DrawInFront" />
+
+<!-- extension of JobDef -->
+<li Class="GiddyUp.CanDoMounted" />
 ```
 
 The in-game mod options allow players to specify which animals are mountable or not, as well as swapping the draw behavior. By including these override extensions, the default assumptions are inverted. So, for example, if it would have by default allowed a monstrous animal to be mounted, the _NotMountable_ extension will prevent this default.
@@ -116,21 +119,6 @@ This restricts the mounting of specific species unless a research project has co
 
 * **researchProjectDefs:** A list of research project defs that must all be completed before mounting is allowed.
 * **researchProjectDefToAttack:** If this field is specified, then that creature cannot participate in mounted combat (the rider can still attack, though).
-
-# Special: Allowed jobs
-
-```xml
-<Operation Class="PatchOperationAdd">
-	<xpath>Defs/JobDef[defName="Mounted"]/modExtensions/li[@Class="GiddyUp.AllowedJobDefs"]/allowedJobDefs</xpath>
-	<value>
-		<li>MyJobDef</li>
-	</value>
-</Operation>
-```
-
-When the rider takes on a new job (a JobDef), they'll check if this is a job that can be accomplished while mounted. If they cannot, then they'll either dismount right away or look to park their ride near their job site. Note that the game uses the term "job" informally and it applies to most any actions, even attacking or using special abilities.
-
-You can patch your JobDef into the whitelist using the example above.
 
 # MayRequire example
 
