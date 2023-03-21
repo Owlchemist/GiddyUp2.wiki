@@ -9,3 +9,5 @@ If you've got a legacy patch for the original Giddy-Up, below are a few notes on
 4. For `FactionRestrictions`, change CSV lists to native lists ( see: https://github.com/Owlchemist/GiddyUp2/wiki#faction-restrictions ).
 
 5. If using a `PatchOperationFindMod`, your `li` should be `Giddy-Up 2`.
+
+6. If using `CompProperties_Mount`'s `drawFront` bool, this is now an [extension override](https://github.com/Owlchemist/GiddyUp2/wiki#basic-overrides).
