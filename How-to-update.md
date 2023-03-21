@@ -12,4 +12,4 @@ If you've got a legacy patch for the original Giddy-Up, below are a few notes on
 
 6. If using `CompProperties_Mount`'s `drawFront` bool, this is now an [extension override](https://github.com/Owlchemist/GiddyUp2/wiki#basic-overrides).
 
-As an side, while you're in the spirit of upgrading, you could also consider just getting rid of the patch entirely and handling it via a [inline MayRequire](https://github.com/Owlchemist/GiddyUp2/wiki#MayRequire-example) instead.
+As an side, while you're in the spirit of upgrading, you could also consider just getting rid of the patch entirely and handling it via an [inline MayRequire](https://github.com/Owlchemist/GiddyUp2/wiki#MayRequire-example) instead directly within the def itself.
