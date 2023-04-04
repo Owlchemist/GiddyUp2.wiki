@@ -12,4 +12,6 @@ If you've got a legacy patch for the original Giddy-Up, below are a few notes on
 
 6. If using `CompProperties_Mount`'s `drawFront` bool, this is now an [extension override](https://github.com/Owlchemist/GiddyUp2/wiki#basic-overrides).
 
+7. Some extension that apply to ThingDef now apply to PawnKindDef instead, such as CustomStats. Review the wiki for details.
+
 As an side, while you're in the spirit of upgrading, you could also consider just getting rid of the patch entirely and handling it via an [inline MayRequire](https://github.com/Owlchemist/GiddyUp2/wiki#MayRequire-example) instead directly within the def itself.
